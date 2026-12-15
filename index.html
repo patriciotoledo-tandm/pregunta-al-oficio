@@ -306,13 +306,14 @@ const icon = {
 };
 
 const PISTAS = [
-  ["¿Cuánto se cobra…", "¿Cuánto se cobra de verdad al empezar como técnico de soporte?"],
-  ["¿Qué estudio después…", "¿Qué me conviene estudiar después del ciclo para trabajar en esto?"],
-  ["¿La IA va a…", "¿La IA va a quitar trabajo a los técnicos de sistemas o lo va a cambiar?"],
-  ["¿Cómo es un día…", "¿Cómo es un día normal de alguien que trabaja en soporte informático?"],
-  ["¿Qué certificación…", "¿Qué certificación vale más la pena sacarse primero?"],
-  ["¿Teletrabajo…", "¿Se puede teletrabajar en informática nada más empezar?"],
-  ["¿Lo peor del oficio…", "¿Qué es lo peor del trabajo que nadie te cuenta?"]
+  ["Si empezaras hoy…", "Si empezaras hoy desde cero, ¿qué harías distinto?"],
+  ["¿Autónomo o empresa…", "¿Compensa ser autónomo o es mejor trabajar para una empresa?"],
+  ["¿El primer cliente…", "¿Cómo se consigue el primer cliente cuando nadie te conoce?"],
+  ["¿Qué se valora…", "¿Qué se valora de verdad en alguien que acaba de llegar a un trabajo?"],
+  ["¿La IA va a…", "¿La IA va a quitar trabajo a los técnicos o lo va a cambiar?"],
+  ["¿Tu peor error…", "¿Cuál ha sido tu peor error en el trabajo y qué aprendiste de él?"],
+  ["¿Montar algo propio…", "¿Merece la pena montar una empresa propia?"],
+  ["¿Lo que nadie cuenta…", "¿Qué es lo que nadie te cuenta de este oficio?"]
 ];
 
 let route = (location.hash || "").replace("#", "");
@@ -356,7 +357,7 @@ function viewEnviar(){
   const lleno = enviadas >= MAX_ENVIOS;
   return '<section class="scr">' + stepsHtml("enviar") +
     '<h1>¿Qué quieres saber del oficio?</h1>' +
-    '<p class="lead">Pregunta lo que quieras sobre trabajar en informática. Es anónimo: sin nombre y sin cuenta.</p>' +
+    '<p class="lead">Sobre el trabajo, montar algo propio o lo que opina tu profesor después de vivirlo. Es anónimo: sin nombre y sin cuenta.</p>' +
     '<div>' +
       '<form class="compose" id="compose"' + (lleno ? ' hidden' : '') + '>' +
         '<div class="field"><label class="sr" for="q">Tu pregunta</label>' +
