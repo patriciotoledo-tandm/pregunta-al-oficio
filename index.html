@@ -168,7 +168,8 @@ body.proj .top{position:static;padding:22px 40px;background:transparent;backdrop
 @keyframes land{from{opacity:0;transform:translateY(-40px) scale(.8) rotate(-4deg);filter:blur(4px)}to{opacity:1;transform:none;filter:none}}
 .focus{background:var(--ink);color:var(--ice);border-radius:32px;padding:clamp(28px,3vw,48px);margin-bottom:20px;animation:rise 600ms var(--ease-out) both}
 .focus p{font:600 clamp(30px,3.2vw,52px)/1.12 "Space Grotesk";letter-spacing:-0.03em;margin:10px 0 0}
-.pj .rank{overflow:hidden}
+.pj .rank{overflow:hidden;flex:1;min-height:0;grid-auto-rows:max-content;align-content:start;padding:2px 2px 24px;margin:-2px}
+.pj .ri .txt{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .pj .ri{padding:14px 18px}
 
 /* ---------- profe ---------- */
@@ -405,7 +406,7 @@ function viewProyector(){
   } else {
     const foco = ranking.find(r => r.id === sala.foco);
     right = (foco ? '<div class="focus"><span class="tag">Respondiendo ahora</span><p>' + esc(foco.texto) + '</p></div>' : '<h1>Lo que más queréis <em>saber</em>.</h1>') +
-      rankHtml(ranking, {limit: foco ? 5 : 7});
+      rankHtml(ranking, {limit: foco ? 4 : 6});
   }
   return '<div class="pj"><aside><div class="qr" id="qr">' + qrSvg() + '</div>' +
     '<div class="url"><small>O entra en</small>' + esc(pageUrl().replace(/^https?:\/\//, "")) + '</div>' +
